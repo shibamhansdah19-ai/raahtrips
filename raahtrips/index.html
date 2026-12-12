@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raahtrips.com — Premium DMC of Odisha | Tour Packages, Self-Drive & Custom Itineraries</title>
+  <meta
+    name="description"
+    content="Raahtrips is a premium Destination Management Company (DMC) of Odisha based in Sundarpada, Bhubaneswar. Explore curated Odisha tour packages across Puri, Konark, Bhubaneswar, Cuttack, Koraput, Daringbadi & Mayurbhanj, self-drive rentals in Bhubaneswar, Puri, Konark & Cuttack, and custom day-by-day trip planning."
+  />
+  <meta name="theme-color" content="#09090B" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ================= TOP NAVIGATION ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="Raahtrips Home">
+        <!-- Custom SVG Emblem inspired by RAAH TRIPS business identity -->
+        <svg class="brand-emblem" viewBox="0 0 120 120" width="44" height="44" aria-hidden="true">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#E7CE94" />
+              <stop offset="50%" stop-color="#C9A96E" />
+              <stop offset="100%" stop-color="#9A7B42" />
+            </linearGradient>
+          </defs>
+          <path d="M20 34 A46 46 0 0 1 100 34" fill="none" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M22 88 A46 46 0 0 0 98 88" fill="none" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M44 35 Q60 21 76 35" fill="none" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linecap="round" />
+          <path d="M60 18 L62.6 25.4 L70 28 L62.6 30.6 L60 38 L57.4 30.6 L50 28 L57.4 25.4 Z" fill="url(#goldGrad)" />
+          <!-- RAAH Mountain Typography Mark -->
+          <text x="20" y="65" fill="url(#goldGrad)" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="25" letter-spacing="1.5">R</text>
+          <path d="M38 65 L47 46 L56 65 L51.5 65 L47 55 L42.5 65 Z" fill="url(#goldGrad)" />
+          <path d="M56 65 L65 46 L74 65 L69.5 65 L65 55 L60.5 65 Z" fill="url(#goldGrad)" />
+          <text x="77" y="65" fill="url(#goldGrad)" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="25" letter-spacing="1.5">H</text>
+          <!-- Jet Swoosh -->
+          <path d="M22 72 Q62 63 97 65" fill="none" stroke="url(#goldGrad)" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M98 63 L108 60 L102 67 L105 71 L99 68 Z" fill="url(#goldGrad)" />
+          <text x="60" y="84" text-anchor="middle" fill="#E7CE94" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="9.5" letter-spacing="4.2">TRIPS</text>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">RAAHTRIPS<span class="brand-dot">.COM</span></span>
+          <span class="brand-sub">Premium DMC of Odisha</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#destinations" class="nav-link" data-section="destinations">Destinations</a>
+        <a href="#packages" class="nav-link" data-section="packages">Packages</a>
+        <a href="#self-drive" class="nav-link" data-section="self-drive">Self-Drive</a>
+        <a href="#itinerary" class="nav-link" data-section="itinerary">Itinerary Maker</a>
+        <a href="#about" class="nav-link" data-section="about">About Us</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+919777618819" class="header-phone" aria-label="Call Raahtrips at +91 97776 18819">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+91 97776 18819</span>
+        </a>
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile & Tablet Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+    <aside class="mobile-drawer-panel" role="dialog" aria-label="Mobile Navigation">
+      <div class="drawer-header">
+        <div class="brand-text">
+          <span class="brand-name">RAAHTRIPS<span class="brand-dot">.COM</span></span>
+          <span class="brand-sub">Sundarpada, Bhubaneswar</span>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="drawer-links" aria-label="Mobile links">
+        <a href="#home" class="drawer-link active">Home</a>
+        <a href="#destinations" class="drawer-link">7 Odisha Destinations</a>
+        <a href="#packages" class="drawer-link">Tour Packages</a>
+        <a href="#self-drive" class="drawer-link">Self-Drive Fleet (4 Hubs)</a>
+        <a href="#itinerary" class="drawer-link">Custom Itinerary Maker</a>
+        <a href="#about" class="drawer-link">About Raahtrips</a>
+        <a href="#contact" class="drawer-link">Contact &amp; Support</a>
+      </nav>
+      <div class="drawer-footer">
+        <p class="drawer-hub-note">Self-Drive Pickup Hubs: Bhubaneswar • Puri • Konark • Cuttack</p>
+        <a href="https://wa.me/919777618819?text=Hi%20Raahtrips!%20I%20would%20like%20to%20plan%20an%20Odisha%20trip." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+          WhatsApp +91 97776 18819
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-konark.jpg"
+          alt="Konark Sun Temple illuminated by golden twilight lamps in Odisha"
+          class="hero-bg-img"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Odisha's Premier Destination Management Company</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-title-white">Discover Odisha's Timeless Beauty</span>
+          <span class="hero-title-crimson">Through Unforgettable Journeys.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Raahtrips crafts immersive travel packages across Odisha's most iconic destinations—and powers seamless self-drive rentals across Bhubaneswar, Puri, Konark &amp; Cuttack. From sacred stone chariots to misty Koraput valleys, we turn every mile into a story worth telling.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#packages" class="btn btn-primary">Explore Tours</a>
+          <a href="#itinerary" class="btn btn-glass">Build Custom Itinerary</a>
+          <a href="#self-drive" class="btn btn-outline-gold">Self-Drive Fleet</a>
+        </div>
+
+        <div class="hero-bottom-bar">
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>7 Iconic Regions</strong>
+              <span>Puri to Koraput &amp; Similipal</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>4 Local Self-Drive Hubs</strong>
+              <span>Bhubaneswar • Puri • Konark • Cuttack</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>Tailored Itineraries</strong>
+              <span>Instant Day-by-Day Planner</span>
+            </div>
+          </div>
+
+          <a href="#experience" class="hero-arrow-link" aria-label="Scroll to Odisha experience overview">
+            <svg class="hero-diagonal-arrow" viewBox="0 0 64 64" width="54" height="54" fill="none" aria-hidden="true">
+              <path d="M14 14 L50 50" stroke="currentColor" stroke-width="4.5" stroke-linecap="square" />
+              <path d="M50 22 V50 H22" stroke="currentColor" stroke-width="4.5" stroke-linecap="square" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDITORIAL SHOWCASE (Reference Lower Fold) ================= -->
+    <section class="editorial-section grid-surface" id="experience">
+      <div class="ambient-glow ambient-glow-tr" aria-hidden="true"></div>
+      <div class="container editorial-grid">
+        <div class="editorial-copy">
+          <span class="section-tag">Curated By Locals • Sundarpada, Bhubaneswar</span>
+          <h2 class="section-title">
+            Experience Odisha's Breathtaking
+            <span class="text-crimson">Temples, Coastlines &amp; Wild Highlands.</span>
+          </h2>
+          <p class="section-lead">
+            Whether you seek morning darshan in Puri, watching sunrise illuminate Konark's Sun Chariot, tasting Cuttack's silver-city heritage, or disappearing into the misty peaks of Koraput, Daringbadi pines, and Similipal jungles—every journey is orchestrated by Odisha insiders.
+          </p>
+
+          <div class="service-pillars">
+            <div class="pillar-card">
+              <div class="pillar-badge">01</div>
+              <div>
+                <h3>All-Odisha Guided Packages</h3>
+                <p>Seamless private chauffeur circuits covering Bhubaneswar, Puri, Konark, Cuttack, Koraput, Daringbadi &amp; Mayurbhanj.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-badge pillar-badge-gold">02</div>
+              <div>
+                <h3>Self-Drive in 4 Verified Towns</h3>
+                <p>Trusted direct fleet contacts exclusively in <strong>Bhubaneswar, Puri, Konark &amp; Cuttack</strong> for zero-hassle pickup &amp; drop.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-badge">03</div>
+              <div>
+                <h3>On-Demand Custom Itineraries</h3>
+                <p>Select your places, pace, vehicle preference, and days—preview your tailored Odisha route immediately.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="editorial-visual">
+          <div class="showcase-frame">
+            <span class="showcase-crimson-edge" aria-hidden="true"></span>
+            <img
+              src="assets/images/dest-bhubaneswar.jpg"
+              alt="Ancient Kalinga sandstone temples of Bhubaneswar bathed in warm twilight light"
+              class="showcase-img"
+              loading="lazy"
+            />
+            <div class="showcase-overlay-card">
+              <span class="overlay-pill">Odisha • India's Best Kept Secret</span>
+              <p class="overlay-title">Kalinga Heritage to Eastern Ghats</p>
+              <p class="overlay-meta">Direct local concierge • +91 97776 18819</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7 ICONIC DESTINATIONS ================= -->
+    <section class="section-block grid-surface" id="destinations">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag">Explore The Land of Jagannath</span>
+            <h2 class="section-title">
+              7 Iconic Odisha <span class="text-crimson">Destinations</span>
+            </h2>
+            <p class="section-subcopy">
+              Inspect every location's top sights, drive times, best seasons, and local flavours—or click any destination to add it straight into your custom itinerary.
+            </p>
+          </div>
+          <div class="filter-pills" id="destinationFilters" role="tablist" aria-label="Filter destinations by category">
+            <button type="button" class="filter-pill active" data-filter="all">All 7 Regions</button>
+            <button type="button" class="filter-pill" data-filter="heritage">Heritage &amp; Temples</button>
+            <button type="button" class="filter-pill" data-filter="coast">Coast &amp; Lagoon</button>
+            <button type="button" class="filter-pill" data-filter="hills">Hills &amp; Valleys</button>
+            <button type="button" class="filter-pill" data-filter="wildlife">Wildlife &amp; Falls</button>
+          </div>
+        </div>
+
+        <div class="destinations-grid" id="destinationsGrid">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CURATED TOUR PACKAGES ================= -->
+    <section class="section-block section-dark-alt" id="packages">
+      <div class="ambient-glow ambient-glow-bl" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag">Handcrafted Odisha Circuits</span>
+            <h2 class="section-title">
+              Curated Tour <span class="text-crimson">Packages</span>
+            </h2>
+            <p class="section-subcopy">
+              Transparent sample packages covering coastal heritage, misty highlands, and wildlife safaris—fully customizable for couples, families, and groups.
+            </p>
+          </div>
+          <div class="filter-pills" id="packageFilters" role="tablist" aria-label="Filter tour packages">
+            <button type="button" class="filter-pill active" data-pkg-filter="all">All Packages</button>
+            <button type="button" class="filter-pill" data-pkg-filter="coastal">Coastal &amp; Twin Cities</button>
+            <button type="button" class="filter-pill" data-pkg-filter="highlands">Hills &amp; Wildlife</button>
+            <button type="button" class="filter-pill" data-pkg-filter="grand">Complete Odisha</button>
+          </div>
+        </div>
+
+        <div class="packages-grid" id="packagesGrid">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SELF-DRIVE FLEET (4 VERIFIED TOWNS ONLY) ================= -->
+    <section class="section-block grid-surface" id="self-drive">
+      <div class="container">
+        <div class="selfdrive-banner">
+          <div class="selfdrive-banner-copy">
+            <span class="section-tag tag-gold">Self-Drive Rentals • Local Fleet Network</span>
+            <h2 class="section-title">
+              Drive Odisha <span class="text-crimson">At Your Own Pace.</span>
+            </h2>
+            <p class="section-subcopy">
+              Because vehicle quality and 24/7 roadside backup depend on trusted local partners, our <strong>Self-Drive pickup &amp; drop service operates exclusively in our 4 verified hometown hubs: Bhubaneswar, Puri, Konark &amp; Cuttack.</strong> Planning a trip to Koraput, Daringbadi, or Mayurbhanj? Start a round-trip from Bhubaneswar/Cuttack or choose a chauffeur-driven package.
+            </p>
+            <div class="hub-badges-row" aria-label="Active Self-Drive Cities">
+              <span class="hub-badge"><span class="hub-dot"></span>Bhubaneswar</span>
+              <span class="hub-badge"><span class="hub-dot"></span>Puri</span>
+              <span class="hub-badge"><span class="hub-dot"></span>Konark</span>
+              <span class="hub-badge"><span class="hub-dot"></span>Cuttack</span>
+              <span class="hub-badge hub-badge-muted">Koraput / Daringbadi / Mayurbhanj: Chauffeur or Round-Trip Only</span>
+            </div>
+          </div>
+          <div class="selfdrive-banner-visual">
+            <img
+              src="assets/images/self-drive-odisha.jpg"
+              alt="SUV driving along Puri-Konark Marine Drive in Odisha at sunset"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- Self-Drive Instant Fare & Hub Estimator Bar -->
+        <div class="fleet-calculator" aria-label="Self-drive pickup and fare calculator">
+          <div class="calc-field">
+            <label for="sdPickupCity">Pickup Town (4 Hubs Only)</label>
+            <select id="sdPickupCity">
+              <option value="All">All 4 Hubs (Compare Fleet)</option>
+              <option value="Bhubaneswar" selected>Bhubaneswar</option>
+              <option value="Puri">Puri</option>
+              <option value="Konark">Konark</option>
+              <option value="Cuttack">Cuttack</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="sdPickupPoint">Pickup Landmark</label>
+            <select id="sdPickupPoint">
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="sdDropCity">Return Town</label>
+            <select id="sdDropCity">
+              <option value="Same Hub">Same as Pickup Hub</option>
+              <option value="Bhubaneswar">Bhubaneswar</option>
+              <option value="Puri">Puri</option>
+              <option value="Konark">Konark</option>
+              <option value="Cuttack">Cuttack</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="sdStartDate">Pickup Date</label>
+            <input type="date" id="sdStartDate" />
+          </div>
+          <div class="calc-field">
+            <label for="sdEndDate">Return Date</label>
+            <input type="date" id="sdEndDate" />
+          </div>
+          <div class="calc-summary-pill">
+            <span class="calc-days-label">Rental Duration</span>
+            <strong id="sdDaysDisplay">3 Days</strong>
+          </div>
+        </div>
+
+        <div class="fleet-grid" id="fleetGrid">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+
+        <div class="selfdrive-requirements">
+          <span><strong>Self-Drive Checklist:</strong> Original Driving Licence (LMV) • Aadhaar / Passport KYC • Minimum Age 21+ • Fastag &amp; Insurance Included • Refundable Deposit via UPI/Card</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CUSTOM ITINERARY MAKER ================= -->
+    <section class="section-block section-dark-alt" id="itinerary">
+      <div class="ambient-glow ambient-glow-tr" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag">On-Demand Route Architect</span>
+            <h2 class="section-title">
+              Make Your Custom <span class="text-crimson">Odisha Itinerary</span>
+            </h2>
+            <p class="section-subcopy">
+              Pick the exact destinations you want to visit, choose your trip length and travel style (chauffeur tour or self-drive from our 4 hubs), and preview your personalized day-by-day plan instantly.
+            </p>
+          </div>
+        </div>
+
+        <div class="builder-layout">
+          <!-- Left Configuration Panel -->
+          <form class="builder-controls" id="itineraryBuilderForm" onsubmit="return false;">
+            <div class="builder-step">
+              <div class="step-head">
+                <span class="step-num">01</span>
+                <div>
+                  <h3>Select Destinations</h3>
+                  <p>Tap one or more Odisha locations to include in your route</p>
+                </div>
+              </div>
+              <div class="dest-chips-grid" id="builderDestChips">
+                <!-- Populated by js/app.js -->
+              </div>
+              <div class="builder-quick-presets">
+                <span>Quick Presets:</span>
+                <button type="button" class="preset-btn" data-preset="coastal">Golden Triangle (3)</button>
+                <button type="button" class="preset-btn" data-preset="highlands">Hills Escape (2)</button>
+                <button type="button" class="preset-btn" data-preset="all">All 7 Regions</button>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <div class="step-head">
+                <span class="step-num">02</span>
+                <div>
+                  <h3>Duration &amp; Travelers</h3>
+                  <p>We auto-scale pace and stays to fit your schedule</p>
+                </div>
+              </div>
+              <div class="controls-two-col">
+                <div class="control-box">
+                  <label for="builderDaysRange">Trip Duration: <strong id="builderDaysValue">5 Days / 4 Nights</strong></label>
+                  <input type="range" id="builderDaysRange" min="2" max="12" value="5" />
+                  <div class="range-scale">
+                    <span>2 Days</span>
+                    <span>7 Days</span>
+                    <span>12 Days</span>
+                  </div>
+                </div>
+                <div class="control-box stepper-row">
+                  <div>
+                    <label>Adults</label>
+                    <div class="stepper">
+                      <button type="button" class="stepper-btn" data-target="adults" data-delta="-1" aria-label="Decrease adults">−</button>
+                      <span id="adultsCount">2</span>
+                      <button type="button" class="stepper-btn" data-target="adults" data-delta="1" aria-label="Increase adults">+</button>
+                    </div>
+                  </div>
+                  <div>
+                    <label>Children</label>
+                    <div class="stepper">
+                      <button type="button" class="stepper-btn" data-target="children" data-delta="-1" aria-label="Decrease children">−</button>
+                      <span id="childrenCount">0</span>
+                      <button type="button" class="stepper-btn" data-target="children" data-delta="1" aria-label="Increase children">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <div class="step-head">
+                <span class="step-num">03</span>
+                <div>
+                  <h3>Transport &amp; Stay Style</h3>
+                  <p>Self-drive pickups available in Bhubaneswar, Puri, Konark &amp; Cuttack</p>
+                </div>
+              </div>
+
+              <div class="mode-selector" id="builderModeSelector">
+                <button type="button" class="mode-card active" data-mode="chauffeur">
+                  <strong>Private Chauffeur Package</strong>
+                  <span>AC Sedan / SUV + local driver across all 7 destinations</span>
+                </button>
+                <button type="button" class="mode-card" data-mode="self-drive">
+                  <strong>Self-Drive Vehicle</strong>
+                  <span>Pickup in Bhubaneswar, Puri, Konark or Cuttack only</span>
+                </button>
+                <button type="button" class="mode-card" data-mode="hybrid">
+                  <strong>Hybrid Trip</strong>
+                  <span>Self-drive the coast + chauffeur for Koraput/Daringbadi/Mayurbhanj</span>
+                </button>
+              </div>
+
+              <div class="selfdrive-suboptions hidden" id="builderSelfDriveOpts">
+                <div class="calc-field">
+                  <label for="builderPickupHub">Self-Drive Pickup Hub</label>
+                  <select id="builderPickupHub">
+                    <option value="Bhubaneswar">Bhubaneswar</option>
+                    <option value="Puri">Puri</option>
+                    <option value="Konark">Konark</option>
+                    <option value="Cuttack">Cuttack</option>
+                  </select>
+                </div>
+                <div class="calc-field">
+                  <label for="builderVehiclePick">Preferred Self-Drive Vehicle</label>
+                  <select id="builderVehiclePick">
+                    <!-- Populated dynamically -->
+                  </select>
+                </div>
+              </div>
+
+              <div class="builder-inline-notice hidden" id="builderModeNotice"></div>
+
+              <div class="controls-two-col mt-16">
+                <div class="calc-field">
+                  <label for="builderStayTier">Stay Category</label>
+                  <select id="builderStayTier">
+                    <option value="comfort">Comfort 3★ Hotels &amp; Resorts</option>
+                    <option value="boutique" selected>Boutique Heritage &amp; Eco-Stays</option>
+                    <option value="luxury">Luxury Beachfront &amp; Nature Resorts</option>
+                    <option value="transport-only">Vehicle / Self-Drive Only (No Hotel)</option>
+                  </select>
+                </div>
+                <div class="calc-field">
+                  <label for="builderPace">Trip Pace &amp; Vibe</label>
+                  <select id="builderPace">
+                    <option value="balanced" selected>Balanced Sightseeing &amp; Leisure</option>
+                    <option value="heritage">Temple &amp; Cultural Deep-Dive</option>
+                    <option value="relaxed">Slow Coastal &amp; Nature Retreat</option>
+                    <option value="adventure">Action-Packed Peaks &amp; Safaris</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <div class="step-head">
+                <span class="step-num">04</span>
+                <div>
+                  <h3>Optional Personalization</h3>
+                  <p>Add your travel month or special notes for our team</p>
+                </div>
+              </div>
+              <div class="controls-two-col">
+                <div class="calc-field">
+                  <label for="builderTravelerName">Your Name</label>
+                  <input type="text" id="builderTravelerName" placeholder="e.g., Ananya Mohanty" />
+                </div>
+                <div class="calc-field">
+                  <label for="builderTravelerPhone">Phone / WhatsApp</label>
+                  <input type="tel" id="builderTravelerPhone" placeholder="e.g., +91 98765 43210" />
+                </div>
+              </div>
+              <div class="calc-field mt-12">
+                <label for="builderNotes">Special Preferences (optional)</label>
+                <input
+                  type="text"
+                  id="builderNotes"
+                  placeholder="e.g., Sunrise photography at Konark, Jagannath Mahaprasad lunch, child seat, elderly-friendly pace"
+                />
+              </div>
+            </div>
+          </form>
+
+          <!-- Right Live Output Preview -->
+          <div class="builder-preview" id="itineraryPreviewCard">
+            <div class="preview-header">
+              <div>
+                <span class="preview-kicker">LIVE RAAHTRIPS ROUTE BLUEPRINT</span>
+                <h3 id="previewTitle">5-Day Odisha Custom Journey</h3>
+                <p id="previewRouteLine" class="preview-route">Bhubaneswar → Konark → Puri → Daringbadi</p>
+              </div>
+              <div class="preview-price-box">
+                <span class="price-label">Estimated Total</span>
+                <strong id="previewTotalCost">₹28,400</strong>
+                <small id="previewPerPerson">~₹14,200 / adult</small>
+              </div>
+            </div>
+
+            <div class="preview-meta-tags" id="previewMetaTags">
+              <!-- Populated dynamically -->
+            </div>
+
+            <div class="preview-timeline" id="previewTimeline">
+              <!-- Populated dynamically with Day 1..N -->
+            </div>
+
+            <div class="preview-actions">
+              <button type="button" class="btn btn-primary" id="sendItineraryWhatsappBtn">
+                Send Plan on WhatsApp
+              </button>
+              <button type="button" class="btn btn-glass" id="requestFormalQuoteBtn">
+                Request Formal Quote
+              </button>
+              <button type="button" class="btn btn-outline-subtle btn-span-full" id="printItineraryBtn">
+                Print / PDF
+              </button>
+            </div>
+            <div class="builder-confirmation hidden" id="builderConfirmationBox" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & TRUST ================= -->
+    <section class="section-block grid-surface" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-card-highlight">
+            <span class="section-tag tag-gold">About Raahtrips.com</span>
+            <h2 class="section-title">
+              Your Trusted Odisha <span class="text-crimson">Destination Specialist.</span>
+            </h2>
+            <p class="section-subcopy">
+              Headquartered at <strong>Sundarpada, Bhubaneswar</strong>, Raahtrips bridges authentic local hospitality with reliable road logistics. From curated family temple pilgrimages and luxury coastal honeymoons to rugged Koraput highland expeditions and dependable self-drive cars in our four core towns, we stand by every kilometer of your journey.
+            </p>
+            <div class="trust-badges-bar">
+              <div class="trust-badge-item">
+                <span class="trust-badge-title">Ministry of Tourism</span>
+                <span class="trust-badge-sub">Govt. of India Standards</span>
+              </div>
+              <div class="trust-badge-item">
+                <span class="trust-badge-title">Incredible India</span>
+                <span class="trust-badge-sub">Authentic Cultural Experiences</span>
+              </div>
+              <div class="trust-badge-item">
+                <span class="trust-badge-title">Odisha Tourism</span>
+                <span class="trust-badge-sub">India's Best Kept Secret</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-quad">
+            <div class="stat-tile">
+              <strong>7</strong>
+              <span>Flagship Odisha Regions Covered</span>
+              <p>Koraput, Puri, Konark, Cuttack, Bhubaneswar, Mayurbhanj &amp; Daringbadi</p>
+            </div>
+            <div class="stat-tile">
+              <strong>4 Hubs</strong>
+              <span>Direct Self-Drive Vehicle Contacts</span>
+              <p>On-time handovers in Bhubaneswar, Puri, Konark &amp; Cuttack</p>
+            </div>
+            <div class="stat-tile">
+              <strong>100%</strong>
+              <span>Custom-Made Itineraries</span>
+              <p>Tailored around your arrival times, dietary needs &amp; travel pace</p>
+            </div>
+            <div class="stat-tile">
+              <strong>24/7</strong>
+              <span>Bhubaneswar Desk Support</span>
+              <p>Real human assistance at +91 97776 18819 throughout your trip</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT & INQUIRY ================= -->
+    <section class="section-block section-dark-alt" id="contact">
+      <div class="ambient-glow ambient-glow-bl" aria-hidden="true"></div>
+      <div class="container contact-grid">
+        <div class="contact-info-panel">
+          <span class="section-tag">Talk To Our Odisha Travel Desk</span>
+          <h2 class="section-title">
+            Plan With <span class="text-crimson">Raahtrips Today.</span>
+          </h2>
+          <p class="section-subcopy">
+            Ready to lock a package, reserve a self-drive car in Bhubaneswar, Puri, Konark or Cuttack, or fine-tune your custom itinerary? Reach our Sundarpada office directly.
+          </p>
+
+          <div class="contact-cards">
+            <a href="tel:+919777618819" class="contact-item-card">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div>
+                <small>Phone &amp; WhatsApp Concierge</small>
+                <strong>+91 97776 18819</strong>
+              </div>
+            </a>
+            <a href="mailto:support@raahtrips.com" class="contact-item-card">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <div>
+                <small>Official Support Email</small>
+                <strong>support@raahtrips.com</strong>
+              </div>
+            </a>
+            <div class="contact-item-card">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div>
+                <small>Head Office</small>
+                <strong>Sundarpada, Bhubaneswar, Odisha</strong>
+              </div>
+            </div>
+            <div class="contact-item-card">
+              <span class="contact-icon" aria-hidden="true">🌐</span>
+              <div>
+                <small>Official Website</small>
+                <strong>www.raahtrips.com</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form-card" id="contactForm">
+          <h3>Quick Trip / Self-Drive Callback</h3>
+          <p class="form-note">Share your dates and requirement—our Bhubaneswar coordinator replies within 30 minutes.</p>
+
+          <div class="controls-two-col">
+            <div class="calc-field">
+              <label for="contactName">Full Name *</label>
+              <input type="text" id="contactName" required placeholder="Your full name" />
+            </div>
+            <div class="calc-field">
+              <label for="contactPhone">WhatsApp / Phone *</label>
+              <input type="tel" id="contactPhone" required placeholder="+91 98XXX XXXXX" />
+            </div>
+          </div>
+
+          <div class="controls-two-col mt-12">
+            <div class="calc-field">
+              <label for="contactService">Service Needed</label>
+              <select id="contactService">
+                <option value="Custom Odisha Package">Custom Odisha Tour Package</option>
+                <option value="Self-Drive Car (Bhubaneswar / Puri / Konark / Cuttack)">Self-Drive Vehicle (4 Towns Only)</option>
+                <option value="Pre-Made Package Inquiry">Pre-Made Tour Package</option>
+                <option value="Corporate / Group Tour">Family / Group Tour</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label for="contactDate">Preferred Start Date</label>
+              <input type="date" id="contactDate" />
+            </div>
+          </div>
+
+          <div class="calc-field mt-12">
+            <label for="contactMessage">Destinations &amp; Notes</label>
+            <textarea
+              id="contactMessage"
+              rows="4"
+              placeholder="Tell us which Odisha spots you want to visit (e.g., Puri, Konark, Koraput, Daringbadi, Mayurbhanj) or which self-drive car & pickup hub you prefer..."
+            ></textarea>
+          </div>
+
+          <div class="contact-form-actions">
+            <button type="submit" class="btn btn-primary">Submit Callback Request</button>
+            <a
+              href="https://wa.me/919777618819?text=Hello%20Raahtrips!%20I%20need%20help%20planning%20my%20Odisha%20trip."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass"
+            >
+              Chat on WhatsApp
+            </a>
+          </div>
+          <div class="builder-confirmation hidden" id="contactConfirmation" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-link">
+          <svg class="brand-emblem" viewBox="0 0 120 120" width="42" height="42" aria-hidden="true">
+            <path d="M20 34 A46 46 0 0 1 100 34" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M22 88 A46 46 0 0 0 98 88" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M60 18 L62.6 25.4 L70 28 L62.6 30.6 L60 38 L57.4 30.6 L50 28 L57.4 25.4 Z" fill="#C9A96E" />
+            <text x="20" y="65" fill="#C9A96E" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="25" letter-spacing="1.5">R</text>
+            <path d="M38 65 L47 46 L56 65 L51.5 65 L47 55 L42.5 65 Z" fill="#C9A96E" />
+            <path d="M56 65 L65 46 L74 65 L69.5 65 L65 55 L60.5 65 Z" fill="#C9A96E" />
+            <text x="77" y="65" fill="#C9A96E" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="25" letter-spacing="1.5">H</text>
+            <path d="M22 72 Q62 63 97 65" fill="none" stroke="#C9A96E" stroke-width="2.1" stroke-linecap="round" />
+            <text x="60" y="84" text-anchor="middle" fill="#E7CE94" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="9.5" letter-spacing="4.2">TRIPS</text>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">RAAHTRIPS<span class="brand-dot">.COM</span></span>
+            <span class="brand-sub">Premium DMC of Odisha</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Odisha travel packages, custom day-by-day itineraries, and local self-drive vehicles across Bhubaneswar, Puri, Konark &amp; Cuttack.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Odisha Destinations</h4>
+        <ul>
+          <li><a href="#destinations" data-open-dest="bhubaneswar">Bhubaneswar</a></li>
+          <li><a href="#destinations" data-open-dest="puri">Puri &amp; Chilika</a></li>
+          <li><a href="#destinations" data-open-dest="konark">Konark Sun Temple</a></li>
+          <li><a href="#destinations" data-open-dest="cuttack">Cuttack Silver City</a></li>
+          <li><a href="#destinations" data-open-dest="koraput">Koraput &amp; Deomali</a></li>
+          <li><a href="#destinations" data-open-dest="daringbadi">Daringbadi Pine Hills</a></li>
+          <li><a href="#destinations" data-open-dest="mayurbhanj">Mayurbhanj &amp; Similipal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services &amp; Self-Drive</h4>
+        <ul>
+          <li><a href="#packages">Curated Odisha Packages</a></li>
+          <li><a href="#itinerary">Custom Itinerary Maker</a></li>
+          <li><a href="#self-drive">Self-Drive: Bhubaneswar</a></li>
+          <li><a href="#self-drive">Self-Drive: Puri &amp; Konark</a></li>
+          <li><a href="#self-drive">Self-Drive: Cuttack</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Reach Us</h4>
+        <ul>
+          <li><a href="tel:+919777618819">+91 97776 18819</a></li>
+          <li><a href="mailto:support@raahtrips.com">support@raahtrips.com</a></li>
+          <li>Sundarpada, Bhubaneswar, Odisha</li>
+          <li>www.raahtrips.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> Raahtrips.com — All rights reserved.</p>
+      <p>Sample packages &amp; tariffs shown for initial showcase • Rates customizable on request.</p>
+    </div>
+  </footer>
+
+  <!-- ================= UNIVERSAL DETAIL / BOOKING MODAL ================= -->
+  <div class="modal-overlay hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FLOATING WHATSAPP SHORTCUT & TOAST ================= -->
+  <a
+    href="https://wa.me/919777618819?text=Hi%20Raahtrips!%20I%27m%20exploring%20Odisha%20packages%20and%20self-drive%20cars."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="Chat on WhatsApp with Raahtrips"
+  >
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.531c.281-.313.609-.391.813-.391s.406.016.578.016c.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"/></svg>
+    <span class="wa-label">Plan Trip</span>
+  </a>
+
+  <div class="toast-banner hidden" id="toastBanner" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" async></script>
+  <script src="js/data.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
